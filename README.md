@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/misthi125/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/misthi125/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3477-fruits-into-baskets-ii](https://github.com/misthi125/leetcode/tree/master/3477-fruits-into-baskets-ii) |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/misthi125/leetcode/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Sorting
 |  |
 | ------- |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/misthi125/leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/misthi125/leetcode/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2540-minimum-common-value](https://github.com/misthi125/leetcode/tree/master/2540-minimum-common-value) |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/misthi125/leetcode/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3829-design-ride-sharing-system](https://github.com/misthi125/leetcode/tree/master/3829-design-ride-sharing-system) |
 ## String
 |  |
@@ -643,6 +645,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3074-apple-redistribution-into-boxes](https://github.com/misthi125/leetcode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/misthi125/leetcode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/misthi125/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/misthi125/leetcode/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 ## Counting
 |  |
 | ------- |
