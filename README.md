@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/misthi125/leetcode/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/misthi125/leetcode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/misthi125/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/misthi125/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3477-fruits-into-baskets-ii](https://github.com/misthi125/leetcode/tree/master/3477-fruits-into-baskets-ii) |
 ## Sorting
 |  |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/misthi125/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/misthi125/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2326-spiral-matrix-iv](https://github.com/misthi125/leetcode/tree/master/2326-spiral-matrix-iv) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/misthi125/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 ## Simulation
 |  |
 | ------- |
@@ -640,6 +642,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/misthi125/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3074-apple-redistribution-into-boxes](https://github.com/misthi125/leetcode/tree/master/3074-apple-redistribution-into-boxes) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/misthi125/leetcode/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/misthi125/leetcode/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 ## Counting
 |  |
 | ------- |
